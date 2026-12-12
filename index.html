@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="古文字學教材數字閱讀本參賽展示版，含兩篇217項認讀練習與必要教材節選。">
+  <title>古文字学教材数字阅读本</title>
+  <link rel="stylesheet" href="book.css">
+  <script src="index-data.js" defer></script>
+  <script src="reading-items.js" defer></script><script src="study.js" defer></script>
+  <script src="book.js" defer></script>
+<link rel="stylesheet" href="motion.css"><script defer src="motion.js"></script></head>
+<body>
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="mast">
+    <div class="frame mast-inner">
+      <a class="brand" href="#">古文字學</a>
+      <nav aria-label="教材導航">
+        <a href="#catalog">教材目錄</a>
+        <a href="about.html">&#33831;&#32769;&#24107;&#33287;&#36889;&#38272;&#35506;</a>
+        <a href="#app-4">字例依據</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame" id="main" tabindex="-1"></main>
+  <footer class="frame footer">
+    <div class="colophon"><p>《古文字學》　肖聖中 主編</p>
+    <details><summary>書目、版權與數字化說明</summary>
+      <p>肖聖中主編《古文字學》，高等教育出版社，2023 年 1 月，388 頁。ISBN 978-7-04-058844-6。出版社簡體書目署名「肖圣中」，武漢大學出版消息署名「萧圣中」。</p>
+      <p>教材中肖聖中先生創作的文字及原創內容，著作權歸肖聖中先生。教材所引拓片、圖版及文獻沿用原書署名與出處，相關權利歸各權利人。</p>
+      <p>我選修肖聖中老師的古文字學課時，老師即將退休，那是他最後一年開這門課。老師在課程群裏把 Word 版教材發給了我們。我把這份教材整理成網頁，讓人可以順著課文讀下去，對照字形和拓片。做這個網站，是想為這門課留一份紀念，也記下我跟隨肖老師學習古文字的這段日子。</p>
+      <p><a href="https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=62bc8e8b938b7cc2960eec91">高等教育出版社書目</a>　<a href="https://news.whu.edu.cn/info/1015/69124.htm">武漢大學出版消息</a></p>
+    </details></div>
+  </footer>
+  <dialog id="zoom" aria-labelledby="zoom-title">
+    <div class="zoom-top">
+      <div><h2 id="zoom-title">教材原圖</h2></div>
+      <form method="dialog"><button type="submit">關閉</button></form>
+    </div>
+    <div class="plate-body"><div id="zoom-viewport" tabindex="0" aria-label="放大的圖版">
+      <div id="zoom-frame"><img id="zoom-img" alt=""><span id="zone" hidden></span></div>
+    </div>
+    <aside class="plate-reading"><span>開篇釋文</span><p id="zoom-caption"></p></aside></div>
+    <div class="zoom-actions" aria-label="圖版縮放">
+      <button type="button" id="smaller" aria-label="縮小圖版">−</button>
+      <button type="button" id="larger" aria-label="放大圖版">＋</button>
+      <button type="button" id="fit">適合視窗</button>
+
+    </div>
+  </dialog>
+  <noscript>請開啟瀏覽器的 JavaScript，以載入教材正文和圖版。</noscript>
+</body>
+</html>

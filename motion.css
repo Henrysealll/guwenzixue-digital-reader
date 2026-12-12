@@ -1,0 +1,22 @@
+.reading-line{position:fixed;inset:0 0 auto;height:3px;background:var(--mark);transform-origin:left;transform:scaleX(0);z-index:1000;pointer-events:none}
+.toc-list a:is(:hover,:focus-visible){background:linear-gradient(90deg,#90342910,transparent);color:var(--mark)}
+@keyframes unfold{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes settle{from{opacity:.2;translate:0 9px}to{opacity:1;translate:0}}
+@keyframes proof{from{opacity:.3;scale:.97}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:no-preference){
+ .book-cover .catalog-title{animation:unfold .72s cubic-bezier(.22,.7,.24,1)}
+ .imprint{animation:settle .38s .28s backwards}
+ .directory-tools,.study-links,.reader-head,.memorial h1,.interview,.rec-answer,details[open]>ul{animation:settle .32s ease-out}
+ .catalog-group{animation:settle .36s .08s backwards}
+ .catalog-group:nth-child(2){animation-delay:.15s}
+ .catalog-group:nth-child(3){animation-delay:.22s}
+ #zoom[open],.rec-shapes{animation:proof .2s ease-out}
+ .toc-list a span,.mast nav a,.study-links a{transition:translate .2s,color .2s}
+ .toc-list a:is(:hover,:focus-visible) span:first-child{translate:4px}
+ .mast nav a:hover,.study-links a:hover{translate:0 -2px}
+ .memorial h2:after,.reader-head h1:after{content:"";display:block;width:2em;height:2px;background:var(--mark);margin-top:.45em;animation:unfold .5s ease-out}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .book-cover:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 38% 95% at var(--light-x,50%) var(--light-y,50%),#fff6cd24,transparent);opacity:0;transition:opacity .45s}
+ .book-cover:hover:after{opacity:1}
+}
